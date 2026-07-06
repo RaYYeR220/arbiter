@@ -1,0 +1,11 @@
+node_modules/
+dist/
+*.log
+.env
+.env.*
+wallet.json
+id.json
+.devnet-wallet.json
+.devnet-wallet2.json
+.devnet-wallet3.json
+.devnet-session.json

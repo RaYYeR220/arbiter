@@ -1,0 +1,21 @@
+﻿[toolchain]
+package_manager = "yarn"
+
+[features]
+resolution = true
+skip-lint = false
+
+[programs.localnet]
+arbiter = "5hpP1iHgZZBr9vGypSRFCuovXyJnR7MFxvL9LzpamaqY"
+
+[programs.devnet]
+arbiter = "5hpP1iHgZZBr9vGypSRFCuovXyJnR7MFxvL9LzpamaqY"
+
+[provider]
+cluster = "devnet"
+wallet = '~/.config/solana/id.json'
+
+[scripts]
+test = "cargo test"
+
+[hooks]

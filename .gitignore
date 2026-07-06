@@ -1,0 +1,28 @@
+# dependencies
+node_modules/
+.yarn/
+
+# builds / artifacts
+target/
+dist/
+dist-ssr/
+.anchor/
+.vite/
+test-ledger/
+.surfpool/
+**/*.so
+**/*.rs.bk
+
+# env & secrets — NEVER commit
+.env
+.env.*
+!.env.example
+*.local
+wallet.json
+id.json
+.devnet-*.json
+**/*keypair*.json
+
+# misc
+.DS_Store
+*.log
