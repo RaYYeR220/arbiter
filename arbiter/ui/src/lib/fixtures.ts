@@ -75,6 +75,22 @@ export const FIXTURES: FixtureMeta[] = [
     league: "World Cup", homeColor: ["#1f7a3d", "#0f4d24"], awayColor: ["#ffd23f", "#1a4b8c"],
   },
   {
+    id: "18185036", home: "Canada", away: "Morocco", homeCode: "CAN", awayCode: "MAR",
+    league: "World Cup", homeColor: ["#d52b1e", "#8a1610"], awayColor: ["#c1272d", "#1f7a3d"],
+  },
+  {
+    id: "18188721", home: "Paraguay", away: "France", homeCode: "PAR", awayCode: "FRA",
+    league: "World Cup", homeColor: ["#d52b1e", "#0038a8"], awayColor: ["#2e4b9e", "#172a63"],
+  },
+  {
+    id: "18193785", home: "USA", away: "Belgium", homeCode: "USA", awayCode: "BEL",
+    league: "World Cup", homeColor: ["#3b6cb7", "#1d3f73"], awayColor: ["#2b2b2b", "#c8102e"],
+  },
+  {
+    id: "18202701", home: "Argentina", away: "Egypt", homeCode: "ARG", awayCode: "EGY",
+    league: "World Cup", homeColor: ["#7cc6f5", "#3f7fb8"], awayColor: ["#c8102e", "#111111"],
+  },
+  {
     id: "70000001", home: "Argentina", away: "Brazil", homeCode: "ARG", awayCode: "BRA",
     league: "World Cup Final", homeColor: ["#7cc6f5", "#3f7fb8"], awayColor: ["#ffe14d", "#1d9b4e"],
   },
