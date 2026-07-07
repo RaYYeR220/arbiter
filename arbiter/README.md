@@ -99,14 +99,17 @@ so settlement can only ever CPI into the genuine `txoracle`.
 ## Quickstart
 
 ```bash
-# Program: build + test
-cd programs && anchor build && cargo test
+# Program — build all programs (incl. the test-only mock oracle) + test → 21/21.
+# Run from this directory (the Anchor workspace root):
+anchor build && cargo test
+# On a box where `anchor build` can't run, build with cargo directly instead:
+#   (cd programs/mock-oracle && cargo build-sbf) && (cd programs/arbiter && cargo build-sbf && cargo test)
 
 # SDK
 cd sdk && npm install && npm run typecheck
 
 # Web app
-cd ui && npm install && npm run dev
+cd ../ui && npm install && npm run dev
 ```
 
 ```ts
