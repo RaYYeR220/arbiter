@@ -39,6 +39,7 @@ odds-seeded auto-listing factory.
 
 ## Live on Solana devnet
 
+- **Live app** — **[rayyer220.github.io/arbiter](https://rayyer220.github.io/arbiter/)** (reads live markets from devnet; connect any Solana wallet to trade)
 - **Program** [`5hpP1iHgZZBr9vGypSRFCuovXyJnR7MFxvL9LzpamaqY`](https://explorer.solana.com/address/5hpP1iHgZZBr9vGypSRFCuovXyJnR7MFxvL9LzpamaqY?cluster=devnet)
 - **Settlement transcript, odds-seeded markets, and the security proof** —
   transaction links in [`arbiter/DEPLOYMENTS.md`](./arbiter/DEPLOYMENTS.md).

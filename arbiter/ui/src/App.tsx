@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route, Link } from "react-router-dom";
+import { HashRouter, Routes, Route, Link } from "react-router-dom";
 import { AppProviders } from "./lib/providers";
 import { Layout } from "./components/Layout";
 import { MarketsList } from "./pages/MarketsList";
@@ -24,7 +24,7 @@ function NotFound() {
 export function App() {
   return (
     <AppProviders>
-      <BrowserRouter>
+      <HashRouter>
         <Routes>
           <Route element={<Layout />}>
             <Route index element={<MarketsList />} />
@@ -35,7 +35,7 @@ export function App() {
             <Route path="*" element={<NotFound />} />
           </Route>
         </Routes>
-      </BrowserRouter>
+      </HashRouter>
     </AppProviders>
   );
 }

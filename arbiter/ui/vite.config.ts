@@ -31,6 +31,8 @@ function tsSourceResolver(): Plugin {
 }
 
 export default defineConfig({
+  // GitHub Pages serves the app under /arbiter/; local dev + normal builds use /.
+  base: process.env.GHPAGES ? "/arbiter/" : "/",
   plugins: [tsSourceResolver(), react()],
   resolve: {
     alias: {
