@@ -14,6 +14,12 @@ relevant stat; Arbiter verifies it **on-chain** via a CPI into TxLINE's
 and the market's condition holds, funds move — otherwise the transaction reverts.
 No operator, no vote, no dispute window.
 
+## Demo
+
+▶️ **[Watch the demo video](https://youtu.be/REPLACE_WITH_LINK)** — a two-minute
+tour: the live markets board, the on-chain settlement-security proof, and the
+odds-seeded auto-listing factory.
+
 ## Why it stands out
 
 - **Settlement is enforced, not assumed.** The verifier returns its result as a
