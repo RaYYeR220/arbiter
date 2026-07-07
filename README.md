@@ -16,7 +16,7 @@ No operator, no vote, no dispute window.
 
 ## Demo
 
-▶️ **[Watch the demo video](https://youtu.be/REPLACE_WITH_LINK)** — a two-minute
+▶️ **[Watch the demo video](https://youtu.be/M7pqhhXINmE)** — a two-minute
 tour: the live markets board, the on-chain settlement-security proof, and the
 odds-seeded auto-listing factory.
 
